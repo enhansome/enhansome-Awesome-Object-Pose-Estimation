@@ -920,7 +920,7 @@
                         "open_issues": 27,
                         "owner": "ethnhe",
                         "repo": "PVN3D",
-                        "stars": 543,
+                        "stars": 542,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:05:51.081Z"
@@ -2399,7 +2399,7 @@
                         "open_issues": 2,
                         "owner": "real-stanford",
                         "repo": "garmentnets",
-                        "stars": 69,
+                        "stars": 70,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:05:51.081Z"
@@ -3527,7 +3527,7 @@
                         "open_issues": 114,
                         "owner": "liuyuan-pal",
                         "repo": "Gen6D",
-                        "stars": 724,
+                        "stars": 725,
                         "topics": [
                           "6d-pose-estimation",
                           "6dof-pose",
@@ -3651,7 +3651,7 @@
                         "open_issues": 15,
                         "owner": "dingdingcai",
                         "repo": "GSPose",
-                        "stars": 145,
+                        "stars": 146,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:05:51.081Z"
@@ -3958,7 +3958,7 @@
                     "open_issues": 114,
                     "owner": "liuyuan-pal",
                     "repo": "Gen6D",
-                    "stars": 724,
+                    "stars": 725,
                     "topics": [
                       "6d-pose-estimation",
                       "6dof-pose",
@@ -4120,7 +4120,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:27:27.588Z",
+    "last_updated": "2026-12-01T23:22:03.494Z",
     "original_repository_info": {
       "archived": false,
       "description": "[IJCV 2026] Project Page for \"Deep Learning-Based Object Pose Estimation: A Comprehensive Survey\".",
